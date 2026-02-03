@@ -23,6 +23,29 @@ const modules = [
         speech: "Petualangan Rimba! Temukan hewan-hewan lucu!"
     },
     {
+        id: "video",
+        title: "Video Belajar",
+        emoji: "🎬",
+        description: "Tonton video pembelajaran seru!",
+        href: "/video",
+        bgGradient: "from-rose-400 to-pink-500",
+        borderColor: "border-rose-300",
+        shadowColor: "shadow-rose-300/50",
+        speech: "Video Belajar! Tonton video pembelajaran seru!"
+    },
+    {
+        id: "video-animasi",
+        title: "Video Animasi",
+        emoji: "📺",
+        description: "Tonton cerita animasi seperti kartun!",
+        href: "/video-animasi",
+        bgGradient: "from-fuchsia-400 to-purple-500",
+        borderColor: "border-fuchsia-300",
+        shadowColor: "shadow-fuchsia-300/50",
+        speech: "Video Animasi! Tonton cerita hewan yang seru!",
+        isNew: true
+    },
+    {
         id: "berhitung",
         title: "Taman Berhitung",
         emoji: "🔢",
@@ -55,17 +78,17 @@ const modules = [
         shadowColor: "shadow-sky-300/50",
         speech: "Puzzle Rimba! Susun gambar menjadi utuh!"
     },
-    // {
-    //     id: "maze",
-    //     title: "Labirin Rimba",
-    //     emoji: "🌿",
-    //     description: "Bantu hewan menemukan jalan pulang!",
-    //     href: "/maze",
-    //     bgGradient: "from-emerald-400 to-teal-500",
-    //     borderColor: "border-emerald-300",
-    //     shadowColor: "shadow-emerald-300/50",
-    //     speech: "Labirin Rimba! Bantu hewan menemukan jalan pulang!"
-    // },
+    {
+        id: "maze",
+        title: "Labirin Rimba",
+        emoji: "🌿",
+        description: "Bantu hewan menemukan jalan pulang!",
+        href: "/maze",
+        bgGradient: "from-emerald-400 to-teal-500",
+        borderColor: "border-emerald-300",
+        shadowColor: "shadow-emerald-300/50",
+        speech: "Labirin Rimba! Bantu hewan menemukan jalan pulang!"
+    },
     {
         id: "jejak",
         title: "Mencari Jejak",
@@ -76,28 +99,6 @@ const modules = [
         borderColor: "border-amber-300",
         shadowColor: "shadow-amber-300/50",
         speech: "Mencari Jejak! Ikuti jejak untuk menemukan hewan!"
-    },
-    {
-        id: "video",
-        title: "Video Belajar",
-        emoji: "🎬",
-        description: "Tonton video pembelajaran seru!",
-        href: "/video",
-        bgGradient: "from-rose-400 to-pink-500",
-        borderColor: "border-rose-300",
-        shadowColor: "shadow-rose-300/50",
-        speech: "Video Belajar! Tonton video pembelajaran seru!"
-    },
-    {
-        id: "reward",
-        title: "Toko Stiker",
-        emoji: "🎁",
-        description: "Tukar bintangmu dengan stiker lucu!",
-        href: "/reward",
-        bgGradient: "from-violet-400 to-indigo-500",
-        borderColor: "border-violet-300",
-        shadowColor: "shadow-violet-300/50",
-        speech: "Toko Stiker! Belanja stiker dengan bintangmu!"
     },
     // {
     //     id: "jelajah",
@@ -124,16 +125,15 @@ const modules = [
         isNew: true
     },
     {
-        id: "video-animasi",
-        title: "Video Animasi",
-        emoji: "📺",
-        description: "Tonton cerita animasi seperti kartun!",
-        href: "/video-animasi",
-        bgGradient: "from-fuchsia-400 to-purple-500",
-        borderColor: "border-fuchsia-300",
-        shadowColor: "shadow-fuchsia-300/50",
-        speech: "Video Animasi! Tonton cerita hewan yang seru!",
-        isNew: true
+        id: "reward",
+        title: "Toko Stiker",
+        emoji: "🎁",
+        description: "Tukar bintangmu dengan stiker lucu!",
+        href: "/reward",
+        bgGradient: "from-violet-400 to-indigo-500",
+        borderColor: "border-violet-300",
+        shadowColor: "shadow-violet-300/50",
+        speech: "Toko Stiker! Belanja stiker dengan bintangmu!"
     },
 ];
 
